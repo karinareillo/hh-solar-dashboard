@@ -1,0 +1,121 @@
+Fecha,Municipio,Tipo_Cliente,Instalaciones,kW_Instalados,Ingresos,Estado
+2025-01-01,Carolina,Comercial,1,21.4,63983,Completado
+2025-01-05,Fajardo,Residencial,1,3.4,11287,Completado
+2025-01-10,Guaynabo,Comercial,1,17.0,50337,Programado
+2025-01-14,Caguas,Residencial,1,4.3,12825,Completado
+2025-01-19,Toa Baja,Residencial,1,7.3,21051,Completado
+2025-01-23,Ponce,Residencial,1,9.9,30493,En Proceso
+2025-01-28,Carolina,Residencial,1,3.5,11793,Programado
+2025-02-02,Caguas,Residencial,1,3.1,9109,Completado
+2025-02-06,Carolina,Comercial,1,44.2,118751,Completado
+2025-02-11,Caguas,Comercial,1,25.9,74075,Completado
+2025-02-15,Mayagüez,Residencial,1,8.9,27322,Completado
+2025-02-20,Bayamón,Residencial,1,9.5,27104,Completado
+2025-02-24,Toa Baja,Industrial,1,178.2,494266,Completado
+2025-03-01,Guaynabo,Residencial,1,5.0,15628,Completado
+2025-03-06,San Juan,Residencial,1,6.0,18222,Completado
+2025-03-10,Ponce,Comercial,1,40.5,120918,Completado
+2025-03-15,Carolina,Comercial,1,47.0,142176,Completado
+2025-03-19,San Juan,Residencial,1,5.2,15575,En Proceso
+2025-03-24,Guaynabo,Residencial,1,6.9,20905,Programado
+2025-03-29,Ponce,Comercial,1,34.6,103298,Completado
+2025-04-02,Toa Baja,Comercial,1,18.9,53292,Completado
+2025-04-07,Carolina,Residencial,1,6.9,22199,Completado
+2025-04-11,Carolina,Residencial,1,8.3,24379,Completado
+2025-04-16,Ponce,Residencial,1,9.5,31206,Completado
+2025-04-20,Mayagüez,Residencial,1,4.5,13725,En Proceso
+2025-04-25,Fajardo,Residencial,1,5.5,18393,Completado
+2025-04-30,Toa Baja,Comercial,1,45.1,117417,Completado
+2025-05-04,Toa Baja,Residencial,1,7.8,23101,Completado
+2025-05-09,Mayagüez,Residencial,1,6.9,20992,Completado
+2025-05-13,Fajardo,Industrial,1,95.2,252149,Completado
+2025-05-18,San Juan,Industrial,1,97.3,281032,Completado
+2025-05-22,Carolina,Residencial,1,9.4,27671,Completado
+2025-05-27,Fajardo,Industrial,1,93.9,256917,En Proceso
+2025-06-01,San Juan,Comercial,1,27.9,81361,Completado
+2025-06-05,San Juan,Residencial,1,6.6,21235,En Proceso
+2025-06-10,Bayamón,Residencial,1,6.6,19377,Completado
+2025-06-14,Bayamón,Industrial,1,115.7,307632,En Proceso
+2025-06-19,Toa Baja,Residencial,1,9.5,31601,Completado
+2025-06-24,Fajardo,Industrial,1,132.3,334774,Programado
+2025-06-28,Arecibo,Industrial,1,148.6,381830,Completado
+2025-07-03,Ponce,Comercial,1,29.2,88881,En Proceso
+2025-07-07,San Juan,Residencial,1,9.3,29424,Completado
+2025-07-12,Toa Baja,Comercial,1,15.2,40742,Completado
+2025-07-16,Mayagüez,Residencial,1,10.0,29056,Completado
+2025-07-21,Arecibo,Residencial,1,5.6,18180,En Proceso
+2025-07-26,San Juan,Residencial,1,6.6,21000,Completado
+2025-07-30,Mayagüez,Industrial,1,128.1,365476,Completado
+2025-08-04,Arecibo,Residencial,1,7.0,21669,Completado
+2025-08-08,Ponce,Residencial,1,8.4,23740,Programado
+2025-08-13,Arecibo,Comercial,1,41.2,126753,Completado
+2025-08-17,Arecibo,Residencial,1,9.9,28168,Completado
+2025-08-22,Carolina,Residencial,1,6.4,19351,Completado
+2025-08-27,Mayagüez,Comercial,1,35.0,92701,Completado
+2025-08-31,Mayagüez,Residencial,1,4.8,14290,Completado
+2025-09-05,Guaynabo,Comercial,1,39.6,110078,Completado
+2025-09-09,Carolina,Residencial,1,4.8,15201,Completado
+2025-09-14,Carolina,Residencial,1,8.6,27434,En Proceso
+2025-09-19,Ponce,Residencial,1,5.6,15996,Completado
+2025-09-23,Mayagüez,Residencial,1,4.1,13895,En Proceso
+2025-09-28,Fajardo,Residencial,1,3.3,10869,Completado
+2025-10-02,Arecibo,Residencial,1,8.4,24608,Completado
+2025-10-07,Bayamón,Comercial,1,21.8,61164,Completado
+2025-10-11,Guaynabo,Comercial,1,49.2,140621,Completado
+2025-10-16,San Juan,Residencial,1,6.0,19479,Completado
+2025-10-21,Fajardo,Industrial,1,177.0,486394,Completado
+2025-10-25,Fajardo,Industrial,1,121.9,307175,Completado
+2025-10-30,Toa Baja,Comercial,1,24.8,76320,En Proceso
+2025-11-03,Arecibo,Comercial,1,29.7,80899,Completado
+2025-11-08,Arecibo,Residencial,1,5.4,15417,Completado
+2025-11-13,Bayamón,Residencial,1,3.1,10100,En Proceso
+2025-11-17,Bayamón,Residencial,1,6.0,18235,Completado
+2025-11-22,Arecibo,Comercial,1,24.1,62844,Programado
+2025-11-26,San Juan,Residencial,1,7.8,24722,Programado
+2025-12-01,Caguas,Residencial,1,7.1,23885,Completado
+2025-12-05,Caguas,Residencial,1,3.9,12818,En Proceso
+2025-12-10,Ponce,Comercial,1,37.8,102186,Completado
+2025-12-15,Caguas,Residencial,1,7.3,21914,Completado
+2025-12-19,Fajardo,Comercial,1,26.9,73446,Completado
+2025-12-24,Fajardo,Comercial,1,37.0,112433,En Proceso
+2025-12-28,Arecibo,Industrial,1,136.7,357024,Completado
+2026-01-02,Ponce,Industrial,1,117.8,304632,En Proceso
+2026-01-06,Guaynabo,Comercial,1,34.7,94360,Completado
+2026-01-11,Carolina,Comercial,1,18.6,56754,Completado
+2026-01-16,Toa Baja,Residencial,1,9.3,28212,Completado
+2026-01-20,Toa Baja,Comercial,1,27.4,84348,Completado
+2026-01-25,Bayamón,Residencial,1,7.4,22711,Completado
+2026-01-29,Toa Baja,Residencial,1,4.5,15155,En Proceso
+2026-02-03,Carolina,Residencial,1,6.5,18424,Completado
+2026-02-08,Arecibo,Comercial,1,34.1,100694,Programado
+2026-02-12,Toa Baja,Comercial,1,36.6,97011,Completado
+2026-02-17,Guaynabo,Residencial,1,8.8,28369,Completado
+2026-02-21,Arecibo,Residencial,1,7.1,23557,En Proceso
+2026-02-26,San Juan,Industrial,1,198.0,549784,Completado
+2026-03-02,Ponce,Comercial,1,34.5,97018,Programado
+2026-03-07,Carolina,Residencial,1,4.8,14607,Completado
+2026-03-12,Bayamón,Residencial,1,3.8,12120,En Proceso
+2026-03-16,Toa Baja,Residencial,1,5.0,16606,Completado
+2026-03-21,Mayagüez,Comercial,1,49.2,141598,Completado
+2026-03-25,Mayagüez,Industrial,1,188.7,476750,Completado
+2026-03-30,Toa Baja,Residencial,1,7.4,23809,Completado
+2026-04-03,Arecibo,Comercial,1,28.4,84307,Programado
+2026-04-08,Fajardo,Industrial,1,184.6,485097,Completado
+2026-04-13,Guaynabo,Residencial,1,7.5,22747,Completado
+2026-04-17,Arecibo,Industrial,1,198.1,544593,Completado
+2026-04-22,San Juan,Residencial,1,7.2,21331,Completado
+2026-04-26,Ponce,Comercial,1,48.2,142810,Completado
+2026-05-01,Caguas,Residencial,1,9.1,28492,Completado
+2026-05-06,Guaynabo,Residencial,1,8.7,29514,Completado
+2026-05-10,Arecibo,Comercial,1,28.8,86820,Completado
+2026-05-15,San Juan,Residencial,1,5.9,17488,Completado
+2026-05-19,Mayagüez,Comercial,1,33.7,100256,Programado
+2026-05-24,Carolina,Comercial,1,48.1,145494,Completado
+2026-05-28,Toa Baja,Residencial,1,9.7,30688,Completado
+2026-06-02,San Juan,Comercial,1,16.6,45390,Completado
+2026-06-07,Fajardo,Residencial,1,8.4,26142,En Proceso
+2026-06-11,Mayagüez,Industrial,1,72.4,202424,Completado
+2026-06-16,Carolina,Comercial,1,36.7,108340,Completado
+2026-06-20,Mayagüez,Comercial,1,49.3,143169,Completado
+2026-06-25,Ponce,Industrial,1,108.8,289081,En Proceso
+2026-06-30,Carolina,Residencial,1,7.9,25895,Completado
